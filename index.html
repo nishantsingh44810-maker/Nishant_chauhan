@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vesture Men – Better clothes, better you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EFE9DE;--surface:#E2D9C9;--ink:#17130F;--muted:#5E5547;--accent:#8A3B1E;--on-accent:#EFE9DE;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14110E;--surface:#1F1A15;--ink:#EFE9DE;--muted:#A79C8A;--accent:#C98A56;--on-accent:#14110E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14110E;--surface:#1F1A15;--ink:#EFE9DE;--muted:#A79C8A;--accent:#C98A56;--on-accent:#14110E;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 "Work Sans",system-ui,sans-serif}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 6vw}
+.logo{font:italic 700 28px "Cormorant Garamond",Georgia,serif;text-decoration:none}
+nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:9vh 6vw 12vh;max-width:1100px}
+.hero h1{font:700 clamp(54px,12vw,150px)/.92 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
+.hero h1 em{display:block;font-weight:500;color:var(--accent);padding-left:.6em}
+.hero p{max-width:34ch;margin:32px 0;color:var(--muted);font-size:18px}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:14px 28px;text-decoration:none;font-weight:600;border-radius:2px}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--muted);margin-left:10px}
+section{padding:10vh 6vw}
+h2{font:700 clamp(34px,6vw,60px)/1 "Cormorant Garamond",Georgia,serif;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--surface);padding:0 0 22px}
+.swatch{aspect-ratio:4/5;display:flex;align-items:end;padding:18px;color:#EFE9DE;font:italic 500 26px "Cormorant Garamond",Georgia,serif}
+.card h3{font:600 17px "Work Sans",sans-serif;margin:18px 18px 4px}
+.card p{margin:0 18px;color:var(--muted);font-size:14px}
+.about{background:var(--surface);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.about p{color:var(--muted);max-width:52ch;margin-bottom:14px}
+.contact{text-align:center}
+.contact h2{margin-bottom:16px}
+.contact p{color:var(--muted);margin-bottom:28px}
+footer{padding:26px 6vw;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">Vesture Men</a>
+  <nav><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <div class="hero">
+    <h1>Better clothes<em>better you.</em></h1>
+    <p>Menswear made to fit sharp and last long. Start with the leather jacket.</p>
+    <a class="btn" href="#collection">See the collection</a><a class="btn alt" href="#contact">Order</a>
+  </div>
+
+  <section id="collection">
+    <h2>The collection</h2>
+    <div class="grid">
+      <div class="card"><div class="swatch" style="background:#1B1714">Classic Biker</div><h3>Black leather jacket</h3><p>Zip pockets, snap collar, clean lining.</p></div>
+      <div class="card"><div class="swatch" style="background:#2E241C">Café Racer</div><h3>Minimal leather jacket</h3><p>Slim cut with a plain collar.</p></div>
+      <div class="card"><div class="swatch" style="background:#5A2A17">Coming soon</div><h3>Next drop</h3><p>Follow us to see it first.</p></div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Why Vesture</h2>
+    <div>
+      <p>Vesture Men is a clothing brand built on one idea: when your clothes fit and feel right, you carry yourself better.</p>
+      <p>Every piece is checked for stitching, finish and fit before it reaches you.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p>Message us on Instagram to order or ask about sizes.</p>
+    <a class="btn" href="https://www.instagram.com/vesture_men/" rel="noopener">Message @vesture_men</a>
+  </section>
+</main>
+<footer><span>© 2026 Vesture Men</span><span>Better clothes, better you.</span></footer>
+</body>
+</html>
